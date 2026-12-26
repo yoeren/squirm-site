@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://squirm.yoeren.com/sitemap-index.xml
